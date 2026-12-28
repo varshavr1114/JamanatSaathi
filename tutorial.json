@@ -1,0 +1,159 @@
+{
+ "total": 168.9,
+ "lines": [
+  {
+   "chapter": "Welcome",
+   "id": "file",
+   "text": "This is Ravi's case file. Ravi is a fictional undertrial prisoner.",
+   "t": 0,
+   "d": 6.3
+  },
+  {
+   "chapter": "Welcome",
+   "id": "date",
+   "text": "The law may entitle him to release, but someone has to notice the date.",
+   "t": 6.3,
+   "d": 6
+  },
+  {
+   "chapter": "Welcome",
+   "id": "route",
+   "text": "Jamanat-Saathi helps you do that. Let us follow his file to the court.",
+   "t": 12.3,
+   "d": 5.3
+  },
+  {
+   "chapter": "Sign in",
+   "id": "login",
+   "text": "Sign in with a demo account, or create one, and choose your role. Each role sees different tools.",
+   "t": 17.6,
+   "d": 8.2
+  },
+  {
+   "chapter": "Dashboard",
+   "id": "dash",
+   "text": "The dashboard counts every record and every stage. All the figures are demonstration data.",
+   "t": 25.8,
+   "d": 7.6
+  },
+  {
+   "chapter": "Dashboard",
+   "id": "identify",
+   "text": "Press “Identify eligible undertrials” to screen all the open records.",
+   "t": 33.4,
+   "d": 6.1
+  },
+  {
+   "chapter": "Add a record",
+   "id": "intake",
+   "text": "To add a record, type the details, or start from a sample document. Use fictional details only.",
+   "t": 39.5,
+   "d": 8.2
+  },
+  {
+   "chapter": "Check",
+   "id": "scan",
+   "text": "Now open Ravi's record and press “Read documents”. In this demo, the reading is simulated.",
+   "t": 47.7,
+   "d": 9.1
+  },
+  {
+   "chapter": "Check",
+   "id": "conf",
+   "text": "Each value shows its source and a confidence level. Green is high, amber is medium and red is low.",
+   "t": 56.8,
+   "d": 8.8
+  },
+  {
+   "chapter": "Check",
+   "id": "low",
+   "text": "This one is only 72 percent. Compare it with the document, then press the tick to verify it.",
+   "t": 65.6,
+   "d": 8.2
+  },
+  {
+   "chapter": "Calculate",
+   "id": "calc",
+   "text": "Next, run the Section 479 calculation. Fixed rules do this step, not AI.",
+   "t": 73.8,
+   "d": 8
+  },
+  {
+   "chapter": "Calculate",
+   "id": "work",
+   "text": "One-third of three years is twelve months. Twenty excluded days are added. The date is 30 January 2026.",
+   "t": 81.8,
+   "d": 11
+  },
+  {
+   "chapter": "Calculate",
+   "id": "colours",
+   "text": "Green means likely eligible. Amber needs a lawyer. Red means not eligible under the configured rules.",
+   "t": 92.8,
+   "d": 9.1
+  },
+  {
+   "chapter": "Draft",
+   "id": "draft",
+   "text": "When the facts are verified, generate the draft. Read it, correct it, and send it for legal review.",
+   "t": 101.9,
+   "d": 7
+  },
+  {
+   "chapter": "Review",
+   "id": "review",
+   "text": "The lawyer gives reasons, approves the result and completes six checks.",
+   "t": 108.9,
+   "d": 6.7
+  },
+  {
+   "chapter": "Review",
+   "id": "copy",
+   "text": "Only then can the approved copy be downloaded for signature.",
+   "t": 115.6,
+   "d": 4.6
+  },
+  {
+   "chapter": "Track",
+   "id": "track",
+   "text": "The superintendent signs it and files it in court, outside this system, then records the date here.",
+   "t": 120.2,
+   "d": 8.6
+  },
+  {
+   "chapter": "Track",
+   "id": "late",
+   "text": "Late cases turn red and move to the top. Each card shows who must act next.",
+   "t": 128.8,
+   "d": 6.6
+  },
+  {
+   "chapter": "Audit",
+   "id": "audit",
+   "text": "The review committee sees district totals and delays, without names.",
+   "t": 135.4,
+   "d": 5.4
+  },
+  {
+   "chapter": "Help",
+   "id": "help",
+   "text": "Need help? Open “How to use” in the menu, and play this video again at any time.",
+   "t": 140.8,
+   "d": 7.9
+  },
+  {
+   "chapter": "Remember",
+   "id": "msg",
+   "text": "Jamanat-Saathi assists legal professionals. It does not grant bail, replace legal judgment or automatically file applications.",
+   "t": 148.7,
+   "d": 11.3
+  },
+  {
+   "chapter": "Remember",
+   "id": "end",
+   "text": "The court decides. Your work gets the right file there on time.",
+   "t": 160,
+   "d": 8.9
+  }
+ ]
+}
